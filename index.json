@@ -1,0 +1,436 @@
+{
+ "release": "2026-12-16.0",
+ "generated": "2026-12-25",
+ "cities": [
+  {
+   "slug": "san-francisco",
+   "city": "San Francisco",
+   "country": "US",
+   "places": 78711,
+   "reach": 383651,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 36
+  },
+  {
+   "slug": "new-york",
+   "city": "New York",
+   "country": "US",
+   "places": 267765,
+   "reach": 230116,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 81
+  },
+  {
+   "slug": "los-angeles",
+   "city": "Los Angeles",
+   "country": "US",
+   "places": 161898,
+   "reach": 501580,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 83
+  },
+  {
+   "slug": "chicago",
+   "city": "Chicago",
+   "country": "US",
+   "places": 99582,
+   "reach": 205370,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 35
+  },
+  {
+   "slug": "seattle",
+   "city": "Seattle",
+   "country": "US",
+   "places": 51283,
+   "reach": 148223,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 28
+  },
+  {
+   "slug": "austin",
+   "city": "Austin",
+   "country": "US",
+   "places": 46172,
+   "reach": 107144,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 29
+  },
+  {
+   "slug": "miami",
+   "city": "Miami",
+   "country": "US",
+   "places": 75067,
+   "reach": 351238,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 32
+  },
+  {
+   "slug": "boston",
+   "city": "Boston",
+   "country": "US",
+   "places": 52920,
+   "reach": 395868,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 37
+  },
+  {
+   "slug": "washington-dc",
+   "city": "Washington, DC",
+   "country": "US",
+   "places": 56193,
+   "reach": 382442,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 64
+  },
+  {
+   "slug": "denver",
+   "city": "Denver",
+   "country": "US",
+   "places": 47270,
+   "reach": 269219,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 28
+  },
+  {
+   "slug": "toronto",
+   "city": "Toronto",
+   "country": "CA",
+   "places": 59360,
+   "reach": 488672,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 53
+  },
+  {
+   "slug": "vancouver",
+   "city": "Vancouver",
+   "country": "CA",
+   "places": 37457,
+   "reach": 284404,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 29
+  },
+  {
+   "slug": "mexico-city",
+   "city": "Mexico City",
+   "country": "MX",
+   "places": 93533,
+   "reach": 237511,
+   "reachSource": "addresses",
+   "zoneKind": "hex",
+   "zones": 34
+  },
+  {
+   "slug": "sao-paulo",
+   "city": "São Paulo",
+   "country": "BR",
+   "places": 103468,
+   "reach": 185468,
+   "reachSource": "addresses",
+   "zoneKind": "hex",
+   "zones": 27
+  },
+  {
+   "slug": "buenos-aires",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "places": 49626,
+   "reach": 144850,
+   "reachSource": "buildings",
+   "zoneKind": "hex",
+   "zones": 35
+  },
+  {
+   "slug": "bogota",
+   "city": "Bogotá",
+   "country": "CO",
+   "places": 32766,
+   "reach": 131126,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 23
+  },
+  {
+   "slug": "london",
+   "city": "London",
+   "country": "GB",
+   "places": 190747,
+   "reach": 127740,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 93
+  },
+  {
+   "slug": "paris",
+   "city": "Paris",
+   "country": "FR",
+   "places": 241783,
+   "reach": 164772,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 33
+  },
+  {
+   "slug": "berlin",
+   "city": "Berlin",
+   "country": "DE",
+   "places": 131463,
+   "reach": 55391,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 82
+  },
+  {
+   "slug": "madrid",
+   "city": "Madrid",
+   "country": "ES",
+   "places": 125088,
+   "reach": 111269,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 39
+  },
+  {
+   "slug": "barcelona",
+   "city": "Barcelona",
+   "country": "ES",
+   "places": 109620,
+   "reach": 108760,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 44
+  },
+  {
+   "slug": "amsterdam",
+   "city": "Amsterdam",
+   "country": "NL",
+   "places": 47186,
+   "reach": 309807,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 42
+  },
+  {
+   "slug": "rome",
+   "city": "Rome",
+   "country": "IT",
+   "places": 98548,
+   "reach": 141453,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 38
+  },
+  {
+   "slug": "stockholm",
+   "city": "Stockholm",
+   "country": "SE",
+   "places": 42295,
+   "reach": 16230,
+   "reachSource": "buildings",
+   "zoneKind": "hex",
+   "zones": 26
+  },
+  {
+   "slug": "dublin",
+   "city": "Dublin",
+   "country": "IE",
+   "places": 15070,
+   "reach": 87449,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 16
+  },
+  {
+   "slug": "lisbon",
+   "city": "Lisbon",
+   "country": "PT",
+   "places": 27863,
+   "reach": 263490,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 26
+  },
+  {
+   "slug": "warsaw",
+   "city": "Warsaw",
+   "country": "PL",
+   "places": 30169,
+   "reach": 28231,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 30
+  },
+  {
+   "slug": "lagos",
+   "city": "Lagos",
+   "country": "NG",
+   "places": 8946,
+   "reach": 149009,
+   "reachSource": "buildings",
+   "zoneKind": "hex",
+   "zones": 38
+  },
+  {
+   "slug": "nairobi",
+   "city": "Nairobi",
+   "country": "KE",
+   "places": 24152,
+   "reach": 127125,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 66
+  },
+  {
+   "slug": "cape-town",
+   "city": "Cape Town",
+   "country": "ZA",
+   "places": 11130,
+   "reach": 26257,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 24
+  },
+  {
+   "slug": "dubai",
+   "city": "Dubai",
+   "country": "AE",
+   "places": 26537,
+   "reach": 39286,
+   "reachSource": "buildings",
+   "zoneKind": "hex",
+   "zones": 35
+  },
+  {
+   "slug": "tel-aviv",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "places": 18371,
+   "reach": 29794,
+   "reachSource": "buildings",
+   "zoneKind": "hex",
+   "zones": 15
+  },
+  {
+   "slug": "mumbai",
+   "city": "Mumbai",
+   "country": "IN",
+   "places": 40855,
+   "reach": 109197,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 55
+  },
+  {
+   "slug": "bengaluru",
+   "city": "Bengaluru",
+   "country": "IN",
+   "places": 48069,
+   "reach": 224582,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 66
+  },
+  {
+   "slug": "delhi",
+   "city": "Delhi",
+   "country": "IN",
+   "places": 38122,
+   "reach": 149516,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 87
+  },
+  {
+   "slug": "singapore",
+   "city": "Singapore",
+   "country": "SG",
+   "places": 53638,
+   "reach": 46306,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 47
+  },
+  {
+   "slug": "tokyo",
+   "city": "Tokyo",
+   "country": "JP",
+   "places": 218342,
+   "reach": 203054,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 29
+  },
+  {
+   "slug": "seoul",
+   "city": "Seoul",
+   "country": "KR",
+   "places": 62814,
+   "reach": 92298,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 42
+  },
+  {
+   "slug": "bangkok",
+   "city": "Bangkok",
+   "country": "TH",
+   "places": 95612,
+   "reach": 163912,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 12
+  },
+  {
+   "slug": "jakarta",
+   "city": "Jakarta",
+   "country": "ID",
+   "places": 56710,
+   "reach": 313384,
+   "reachSource": "buildings",
+   "zoneKind": "zip",
+   "zones": 96
+  },
+  {
+   "slug": "hong-kong",
+   "city": "Hong Kong",
+   "country": "HK",
+   "places": 57109,
+   "reach": 31938,
+   "reachSource": "addresses",
+   "zoneKind": "hex",
+   "zones": 22
+  },
+  {
+   "slug": "sydney",
+   "city": "Sydney",
+   "country": "AU",
+   "places": 55022,
+   "reach": 418090,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 49
+  },
+  {
+   "slug": "melbourne",
+   "city": "Melbourne",
+   "country": "AU",
+   "places": 44355,
+   "reach": 342861,
+   "reachSource": "addresses",
+   "zoneKind": "zip",
+   "zones": 30
+  }
+ ]
+}
